@@ -1,0 +1,7 @@
+﻿{% if place %}
+    <h1>{{ place }} місце</h1>
+    <p>{{ book }}</p>
+{% else %}
+    <h1>{{ book.title }}</h1>
+    <p>Рік: {{ book.year }}</p>
+{% endif %}

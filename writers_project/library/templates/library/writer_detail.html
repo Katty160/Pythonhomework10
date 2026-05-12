@@ -1,0 +1,10 @@
+﻿<h1>{{ name }}</h1>
+<p>Країна: {{ writer.country }}</p>
+<h2>Книги:</h2>
+{% for key, book in writer.books.items %}
+    <p>
+        <a href="/writers/{{ name }}/{{ key }}">
+            {{ book.title }}
+        </a>
+    </p>
+{% endfor %}

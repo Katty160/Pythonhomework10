@@ -1,0 +1,8 @@
+﻿<h1>Письменники</h1>
+{% for writer in writers %}
+    <p>
+        <a href="/writers/{{ writer }}">
+            {{ writer }}
+        </a>
+    </p>
+{% endfor %}

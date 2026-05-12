@@ -1,0 +1,8 @@
+﻿<h1>
+    Книги {{ writer }} за {{ year }} рік
+</h1>
+{% for book in books %}
+    <p>
+        {{ book.title }}
+    </p>
+{% endfor %}

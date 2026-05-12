@@ -1,0 +1,8 @@
+﻿<h1>Топ книг</h1>
+{% for key, value in books.items %}
+    <p>
+        <a href="/books/{{ key }}">
+            {{ key }} місце - {{ value }}
+        </a>
+    </p>
+{% endfor %}
